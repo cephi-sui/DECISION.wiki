@@ -4,4 +4,4 @@ Here'll be some basics you will need to know about GitHub:
 
 2) Pull requests are requests to make a file.
 
-3) That's all I can say right now, comment any questions.
+3) That's all I can say right now, ask me any questions.
